@@ -1,0 +1,26 @@
+[project]
+name = "file-encoding-switcher"
+version = "0.1.0"
+description = "Windows GUI tool to scan file encodings and convert text files to UTF-8."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chardet==5.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.5",
+    "pyinstaller==6.10.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["file_encoding_switcher*"]
